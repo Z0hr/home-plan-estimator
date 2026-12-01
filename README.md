@@ -8,6 +8,35 @@ The goal was to take something simple, like a photo of a one-story house plan, a
 
 [Workflow JSON](Home_Plan_Estimator_v7_1.json) · [Setup](docs/SETUP.md) · [How it works](docs/ARCHITECTURE.md) · [Test results](TEST_REPORT.md) · [Version history](docs/EVOLUTION.md)
 
+## How I got to v7.1
+
+I wanted a starting budget from a simple house plan, before a detailed takeoff and local quotes. The early workflow could process a materials list, but that still left someone doing most of the work before the agents even started.
+
+These are three problems that changed how I built it.
+
+### 1. The input already contained the quantities
+
+- **Problem:** The original Takeoff Agent was mostly organizing quantities someone had already supplied. That did not meet my goal of starting with a plan image.
+- **Decision and implementation:** I moved to image/PDF form uploads, a visual reader and a whole-home cost catalog. The agents select supported assumptions, while code calculates the quantities and totals.
+- **What I checked:** I ran plan uploads through the workflow and inspected the output. Later regression tests covered the calculation paths and foundation/finish selections.
+- **Still unresolved:** A floor plan does not show every construction requirement. Hidden scope needs disclosed allowances, and local pricing still needs separate verification.
+
+### 2. A successful run could still miss visible items
+
+- **Problem:** The workflow could finish and produce a PDF while missing quantities such as sinks or windows. Successful execution was not enough to show that the takeoff was complete.
+- **Decision and implementation:** I added a second visual pass that receives the original plan, not just the first response. It specifically rechecks openings, fixtures, rooms, ceilings, exterior areas and cabinetry. Code then reconciles the feature register and supported area calculations.
+- **What I checked:** I reviewed subsequent outputs, and the regression suite checks that supplied registry counts reach the priced lines, including grouped windows and multiple basins.
+- **Still unresolved:** The models can still misread a plan. Fixed-response tests verify what the code does with observations; they do not measure visual recognition accuracy.
+
+### 3. A revision could fail when the Review Agent skipped its tool
+
+- **Problem:** Changing form options and reusing a project ID exposed an error when the Review Agent did not call `Estimate_Audit`. The workflow stopped at finalization.
+- **Decision and implementation:** I kept the current execution's deterministic audit authoritative. V7.1 checks that audit independently, records a fallback if the tool call is missing, and forces `review_required`. Invalid review JSON or totals that do not reconcile still stop the run.
+- **What I checked:** A local n8n replay deliberately omitted the Review tool call and still produced a PDF marked for review. Regression tests also check that corrupted totals are rejected.
+- **Still unresolved:** This handles the skipped-call case; it does not make live model tool selection reliable or turn temporary memory into permanent project storage.
+
+That is why v7.1 stays as the main version. V8 is a separate optimization prototype, so I can explore further changes without presenting them as improvements to estimating accuracy. The releases preserve the available exports; they are an archive of the iterations, not the original development commit timeline.
+
 ## What it does
 
 1. Accepts a JPG, PNG or PDF through an n8n form.
