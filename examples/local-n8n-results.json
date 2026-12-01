@@ -1,0 +1,1059 @@
+{
+  "n8n_version": "2.49.9",
+  "node_version": "v24.22.3",
+  "execution_kind": "Real local n8n CLI / JS task runner, synthetic AI response fixtures",
+  "not_tested": [
+    "live Gemini/OpenAI responses",
+    "native agent model-tool selection",
+    "persistent memory across real model turns",
+    "browser form upload/download round trip",
+    "user Cloud instance and credentials"
+  ],
+  "pdfs_byte_identical_in_each_v7_v8_pair": true,
+  "results": [
+    {
+      "replay_id": "replay-v7-standard-crawl",
+      "models_mocked": true,
+      "base_total_cents": 31926690,
+      "pdf_pages": 14,
+      "pdf_byte_length": 162030,
+      "review_status": "budget_ready",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 52,
+        "priced_line_count": 52,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "CRAWL"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 12696841,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "1972b4606a455491b61b30cd6d8f47c7e4dda528183f62d07619ea9c18eb71ee",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:11.025Z",
+      "stopped_at_utc": "2026-12-01T01:09:12.727Z",
+      "scenario": "standard-crawl",
+      "version": "v7"
+    },
+    {
+      "replay_id": "replay-v7-upgraded-slab",
+      "models_mocked": true,
+      "base_total_cents": 30604202,
+      "pdf_pages": 13,
+      "pdf_byte_length": 160735,
+      "review_status": "budget_ready",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 50,
+        "priced_line_count": 50,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "SLAB"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 13399650,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "75bddabaff161bc0c714949b2efda0425e41831f381c7d445a4643828a90cbaf",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:16.161Z",
+      "stopped_at_utc": "2026-12-01T01:09:17.368Z",
+      "scenario": "upgraded-slab",
+      "version": "v7"
+    },
+    {
+      "replay_id": "replay-v7-economy-basement-review-fallback",
+      "models_mocked": true,
+      "base_total_cents": 35466408,
+      "pdf_pages": 14,
+      "pdf_byte_length": 161991,
+      "review_status": "review_required",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 52,
+        "priced_line_count": 52,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "BASEMENT"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 11972676,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "f1ef8200cbe52a524a966862940c3fbd873e05165894a30b046a0197356a4e5d",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:20.379Z",
+      "stopped_at_utc": "2026-12-01T01:09:21.600Z",
+      "scenario": "economy-basement-review-fallback",
+      "version": "v7"
+    },
+    {
+      "replay_id": "replay-v8-standard-crawl",
+      "models_mocked": true,
+      "base_total_cents": 31926690,
+      "pdf_pages": 14,
+      "pdf_byte_length": 162030,
+      "review_status": "budget_ready",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 52,
+        "priced_line_count": 52,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "CRAWL"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 12696841,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "1972b4606a455491b61b30cd6d8f47c7e4dda528183f62d07619ea9c18eb71ee",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:24.645Z",
+      "stopped_at_utc": "2026-12-01T01:09:25.913Z",
+      "scenario": "standard-crawl",
+      "version": "v8"
+    },
+    {
+      "replay_id": "replay-v8-upgraded-slab",
+      "models_mocked": true,
+      "base_total_cents": 30604202,
+      "pdf_pages": 13,
+      "pdf_byte_length": 160735,
+      "review_status": "budget_ready",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 50,
+        "priced_line_count": 50,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "SLAB"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 13399650,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "75bddabaff161bc0c714949b2efda0425e41831f381c7d445a4643828a90cbaf",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:29.097Z",
+      "stopped_at_utc": "2026-12-01T01:09:30.405Z",
+      "scenario": "upgraded-slab",
+      "version": "v8"
+    },
+    {
+      "replay_id": "replay-v8-economy-basement-review-fallback",
+      "models_mocked": true,
+      "base_total_cents": 35466408,
+      "pdf_pages": 14,
+      "pdf_byte_length": 161991,
+      "review_status": "review_required",
+      "audit": {
+        "visual_passes": 2,
+        "verification_corrections": [
+          "footprint_depth_ft: initial 29.010526315789473 -> verified 29.01",
+          "wood_stoves: initial null -> verified 0",
+          "porch_floor_sf: initial null -> verified 0",
+          "tray_area_sf: initial null -> verified 0",
+          "wet_floor_sf: initial null -> verified 170"
+        ],
+        "registry_features": 33,
+        "coverage": [
+          {
+            "category": "window",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_single",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_double",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_slider",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "interior_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "closet_door",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "toilet",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "bath_basin",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub_shower",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "tub",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "kitchen_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "laundry_sink",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "dishwasher",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "washer",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "fireplace",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "wood_stove",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "step_set",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "rooms",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "ceilings",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "exterior_surfaces",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "footprint",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          },
+          {
+            "category": "cabinetry",
+            "status": "complete",
+            "note": "Complete synthetic inventory"
+          }
+        ],
+        "line_count": 52,
+        "priced_line_count": 52,
+        "all_lines_priced": true,
+        "foundation_types": [
+          "BASEMENT"
+        ],
+        "flooring_sf": 1378,
+        "conditioned_sf": 1378,
+        "duplicate_families": [],
+        "provisional_allowance_cents": 11972676,
+        "scope_tool_calls": 1,
+        "pricing_tool_calls": 1
+      },
+      "pdf_sha256": "f1ef8200cbe52a524a966862940c3fbd873e05165894a30b046a0197356a4e5d",
+      "all_executed_nodes_succeeded": true,
+      "executed_nodes": [
+        "Manual Replay",
+        "Synthetic Upload (TEST ONLY)",
+        "Settings and Cost Catalog",
+        "Prepare Visual Input",
+        "Vision Reader - Gemini",
+        "Validate Initial Plan",
+        "Prepare Visual Verification",
+        "Visual Verification - Gemini",
+        "Validate Plan",
+        "1 Scope Agent",
+        "Calculate Quantities",
+        "2 Catalog Pricing Agent",
+        "Calculate Costs and Audit",
+        "3 Review Agent",
+        "Finalize Reviewed Estimate",
+        "Create Downloadable PDF",
+        "Assert Replay Result (TEST ONLY)"
+      ],
+      "n8n_status": "success",
+      "started_at_utc": "2026-12-01T01:09:33.475Z",
+      "stopped_at_utc": "2026-12-01T01:09:34.648Z",
+      "scenario": "economy-basement-review-fallback",
+      "version": "v8"
+    }
+  ]
+}

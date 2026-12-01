@@ -1,0 +1,14 @@
+{
+  "name": "home-plan-estimator",
+  "version": "7.1.0",
+  "private": true,
+  "description": "Plan images to preliminary home estimates using n8n agents",
+  "scripts": {
+    "test": "node --test tests/regression.test.cjs",
+    "benchmark": "node tests/benchmark.cjs",
+    "replay:build": "node tests/build-replay.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

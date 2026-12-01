@@ -1,0 +1,47 @@
+{
+  "node": "v24.22.3",
+  "environment": "Local isolated Node.js; AI/network/n8n scheduling excluded",
+  "note": "Microbenchmarks vary by machine. They do not measure end-to-end workflow latency or API cost.",
+  "results": [
+    {
+      "label": "Normal 71-entry catalog tool request",
+      "iterations_per_round": 1500,
+      "rounds": 7,
+      "median_ms_per_call": {
+        "v7_1": 0.03881914533333338,
+        "v8": 0.038903455333333344
+      },
+      "ratio_v7_1_over_v8": 0.9978328403151449
+    },
+    {
+      "label": "Normal 52-line pricing and audit",
+      "iterations_per_round": 700,
+      "rounds": 7,
+      "median_ms_per_call": {
+        "v7_1": 0.07052877857142871,
+        "v8": 0.0711518342857143
+      },
+      "ratio_v7_1_over_v8": 0.9912432937177182
+    },
+    {
+      "label": "Normal 14-page PDF generation",
+      "iterations_per_round": 30,
+      "rounds": 7,
+      "median_ms_per_call": {
+        "v7_1": 5.743624533333332,
+        "v8": 6.104583733333326
+      },
+      "ratio_v7_1_over_v8": 0.9408707922165075
+    },
+    {
+      "label": "Synthetic future-growth stress: 3,071-entry catalog pricing",
+      "iterations_per_round": 200,
+      "rounds": 7,
+      "median_ms_per_call": {
+        "v7_1": 0.5517260099999975,
+        "v8": 0.23065232500000094
+      },
+      "ratio_v7_1_over_v8": 2.3920244896729104
+    }
+  ]
+}

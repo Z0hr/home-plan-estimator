@@ -1,0 +1,45 @@
+{
+  "fixture": "Synthetic cottage; no real plan or live AI used",
+  "project": {
+    "name": "Synthetic Cottage",
+    "location": "Example only - national rates",
+    "finish": "Standard",
+    "foundation": "Follow drawing",
+    "known_area_sf": 0,
+    "notes": "",
+    "id": "fixture-house",
+    "execution_id": "offline-execution-001",
+    "date": "2026-11-30"
+  },
+  "totals": {
+    "low": {
+      "direct_cents": 14731521,
+      "soft_cents": 600000,
+      "overhead_profit_cents": 2209728,
+      "contingency_cents": 2541187,
+      "total_cents": 20082436
+    },
+    "base": {
+      "direct_cents": 22780106,
+      "soft_cents": 1800000,
+      "overhead_profit_cents": 3417016,
+      "contingency_cents": 3929568,
+      "total_cents": 31926690
+    },
+    "high": {
+      "direct_cents": 35279651,
+      "soft_cents": 4600000,
+      "overhead_profit_cents": 5291948,
+      "contingency_cents": 6085740,
+      "total_cents": 51257339
+    }
+  },
+  "lines": 52,
+  "pages": 14,
+  "pdf_sha256": "038bed65cb4921ecda8a0884791fe03d1c8a7f351e7bf71bcb217438e39a7137",
+  "workflow_sha256": "a85ec7986f962af7127d858fa3f345d4004ec8db893f488f4c44c79425a9d616",
+  "preserved_models": {
+    "vision": "gemini-3.1-flash-lite",
+    "agents": "gpt-5.4-mini"
+  }
+}

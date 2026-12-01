@@ -1,0 +1,101 @@
+[
+  {
+    "tag": "materials-v1.0.0",
+    "title": "Materials Estimator · Fixed Catalog",
+    "asset": "Materials_Estimator_v1.0.0.json",
+    "sha256": "48afbb22776c25459cdda8815f362b914af4f8f5170cdf6794542a7e797de769",
+    "description": "Original three-agent materials-list workflow. Takeoff normalizes quantities, Pricing uses the approved synthetic catalog, and Estimator handles calculations and same-session revisions. Text schedules rather than image takeoff.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "materials-v2.0.0",
+    "title": "Materials Estimator · Shopping Search",
+    "asset": "Materials_Estimator_v2.0.0.json",
+    "sha256": "5a724777382e97fee41723f3eb0518a3d44dc444951f87100a37a18aaa1ef992",
+    "description": "Adds product-query construction, external shopping search and supplier-listing collection before price selection. Requires its original search-provider credential and compatible APIs.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "materials-v3.0.0",
+    "title": "Materials Estimator · Model Web Search",
+    "asset": "Materials_Estimator_v3.0.0.json",
+    "sha256": "4551f9201efbe5bd84fa377cb2141ea3dc5503772562c48a4fc2074c2dcd6cba",
+    "description": "Moves retail price discovery to the pricing model web-search configuration. Keeps quantity checks, source-aware prices, scenario calculations and binary PDF output.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "materials-v4.0.0",
+    "title": "Materials Estimator · Refined Web Pricing",
+    "asset": "Materials_Estimator_v4.0.0.json",
+    "sha256": "6365b3025e61b6f6c4558baa22ea42a5ef00d6b8f4229a913c3778a6e3d3f0e9",
+    "description": "Refines the earlier web-pricing export, tool logic and workflow layout. Retains three sequential agents, source-aware price selection and downloadable PDF output.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "materials-v5.0.0",
+    "title": "Materials Estimator · Three Pricing Passes",
+    "asset": "Materials_Estimator_v5.0.0.json",
+    "sha256": "1ad1a011db34335f72836484b3f6370f4a7651626266c54af8263dfbd6ed4af2",
+    "description": "Adds three sequential pricing passes and aggregation of accepted per-item quotes. This experiment explores pricing variability; repeated searches do not establish independent or current market truth.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "v1.0.0",
+    "title": "Home Plan Estimator · Image/PDF Intake",
+    "asset": "Home_Plan_Estimator_v1.0.0.json",
+    "sha256": "efc3c9e6d352425ceba4f2523677ec123bc9144f36953b68801ecf97ac764f2d",
+    "description": "Introduces image/PDF form intake, an OpenAI visual reader, whole-home installed-cost assemblies, Scope/Pricing/Review agents, project review memory and a form-delivered PDF.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "v1.1.0-gemini",
+    "title": "Home Plan Estimator · Gemini Vision",
+    "asset": "Home_Plan_Estimator_v1.1.0-gemini.json",
+    "sha256": "8d137834df9ab7df36ec2d7795bbf6cc62ee8aa7a2522d0dfb1faa09fa281a59",
+    "description": "Moves the visual-reading stage to Gemini while retaining the three-agent budgeting pipeline. Historical snapshot with its original model identifiers and authentication configuration.",
+    "prerelease": true,
+    "latest": false
+  },
+  {
+    "tag": "v3.0.0",
+    "title": "Home Plan Estimator · Second Visual Pass",
+    "asset": "Home_Plan_Estimator_v3.0.0.json",
+    "sha256": "ad6c08efd85b4df4eeeeac02049bb2e84ff19772a041e02f1394e6eb342739a7",
+    "description": "Adds a second inspection of the original plan, itemized openings and fixtures, room/ceiling/exterior coverage, geometry reconciliation and evidence in the PDF. Preserves Gemini 3.1 configuration.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "v4.0.0",
+    "title": "Home Plan Estimator · Verified Quantities Refined",
+    "asset": "Home_Plan_Estimator_v4.0.0.json",
+    "sha256": "4471858f16dc3bfd82b0bf7f9de059779cd1bade10961f3268c2babbed00b9b2",
+    "description": "Refines verified-quantity handling and the two-pass canvas layout. Historical model and node configurations remain unchanged.",
+    "prerelease": false,
+    "latest": false
+  },
+  {
+    "tag": "v7.1.0",
+    "title": "Home Plan Estimator · Validation and Review Fallback",
+    "asset": "Home_Plan_Estimator_v7.1.0.json",
+    "sha256": "f5e55f49510400ca53cb9883b0ea6a615b18dc62cb4fc8bbe30ac45fbb65bd29",
+    "description": "Working baseline with normalized form/measurement handling and current-execution audit checks. A skipped Review audit call records a fallback and forces review_required rather than stopping an otherwise valid PDF.",
+    "prerelease": false,
+    "latest": true
+  },
+  {
+    "tag": "v8.0.0",
+    "title": "Home Plan Estimator · v8 Prototype",
+    "asset": "Home_Plan_Estimator_v8.0.0.json",
+    "sha256": "a85ec7986f962af7127d858fa3f345d4004ec8db893f488f4c44c79425a9d616",
+    "description": "Prototype optimization of v7.1. Preserves the graph and models while indexing catalog lookups and duplicate-family checks. v7.1 remains the recommended main version.",
+    "prerelease": true,
+    "latest": false
+  }
+]

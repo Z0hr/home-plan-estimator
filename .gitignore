@@ -1,0 +1,10 @@
+node_modules/
+local-runtime/
+.n8n/
+.env
+.env.*
+!.env.example
+tests/generated/
+*.log
+credentials*.json
+private/

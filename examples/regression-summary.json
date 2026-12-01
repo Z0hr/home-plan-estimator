@@ -1,0 +1,9 @@
+{
+  "tests": 66,
+  "passed": 66,
+  "failed": 0,
+  "main_version": "7.1 Final",
+  "prototype_version": "8",
+  "live_model_calls": 0,
+  "suite": "v8 prototype vs v7.1 reference"
+}

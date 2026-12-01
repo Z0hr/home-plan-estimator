@@ -1,0 +1,2 @@
+const b=$('Calculate Costs and Audit').first().json;
+return JSON.stringify({audit:b.audit,totals:b.totals,geometry:b.takeoff.geometry,flags:b.flags,assumptions:b.takeoff.assumptions,exclusions:b.settings.exclusions,observations:b.plan,verification:b.verification,priced_lines:b.priced.map(r=>({family:r.family,quantity:r.quantity,unit:r.unit,source:r.source_id})),scope:'Structured audit only, not original-image reinspection. Input query selects focus; current full audit returned.',requested_focus:query});
